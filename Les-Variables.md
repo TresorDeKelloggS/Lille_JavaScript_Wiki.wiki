@@ -11,7 +11,7 @@ Une variable possède trois propriétés importante:
 > En Javascript on ne définit jamais le type d'une variable, on laisse l'ordinateur le faire pour nous.
 
 ## Lexique :
-* On appelle `déclaration` ou `instanciation` d'une variable le fait d'initialiser une varible, de la créer :
+* On appelle `déclaration` ou `instanciation` d'une variable le fait d'initialiser une variable, de la créer :
 
 ![Variable declaration](https://raw.githubusercontent.com/TresorDeKelloggS/Lille_JavaScript_Wiki/master/ressources/variables/declaration.png)
 
