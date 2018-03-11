@@ -7,3 +7,4 @@ Bienvenue sur le Wiki JavaScript de la Wild Code School de Lille. Ce Wiki regrou
 * [Les chaînes de caractères](https://github.com/TresorDeKelloggS/Lille_JavaScript_Wiki/wiki/Les-cha%C3%AEnes-de-caract%C3%A8res)
 * Les conditions
 * Les boucles
+* Interagir avec le DOM et l'utilisateur
